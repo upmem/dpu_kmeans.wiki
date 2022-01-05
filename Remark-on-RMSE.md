@@ -1,0 +1,1 @@
+Because we are not keeping track of the labels during the clustering, the RMSE calculcation takes a bit longer.
